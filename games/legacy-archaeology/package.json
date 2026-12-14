@@ -11,13 +11,13 @@
     "test": "vitest run"
   },
   "dependencies": {
-    "@fontsource-variable/jetbrains-mono": "^5.3.0",
-    "@php-wasm/universal": "3.1.56",
-    "@php-wasm/web-8-4": "3.1.56"
+    "@fontsource-variable/jetbrains-mono": "^5.3.1",
+    "@php-wasm/universal": "3.1.68",
+    "@php-wasm/web-8-4": "3.1.68"
   },
   "devDependencies": {
-    "@php-wasm/node": "3.1.56",
-    "vite": "^8.3.1",
-    "vitest": "^5.0.2"
+    "@php-wasm/node": "3.1.68",
+    "vite": "^8.4.2",
+    "vitest": "^5.1.2"
   }
 }
