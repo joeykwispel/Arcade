@@ -11,9 +11,9 @@
     "test": "shadow-cljs compile test && node out/test.cjs"
   },
   "dependencies": {
-    "@fontsource-variable/jetbrains-mono": "^5.3.0"
+    "@fontsource-variable/jetbrains-mono": "^5.3.1"
   },
   "devDependencies": {
-    "shadow-cljs": "^3.5.3"
+    "shadow-cljs": "^3.6.0"
   }
 }
