@@ -9,6 +9,6 @@
     "test": "node build.mjs && node --test"
   },
   "dependencies": {
-    "@fontsource-variable/jetbrains-mono": "^5.3.0"
+    "@fontsource-variable/jetbrains-mono": "^5.3.1"
   }
 }
